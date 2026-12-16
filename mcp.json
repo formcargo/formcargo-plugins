@@ -3,17 +3,7 @@
   "mcpServers": {
     "formcargo": {
       "type": "streamable-http",
-      "url": "https://formcargo.com/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://formcargo.com/oauth/authorize",
-            "tokenUrl": "https://formcargo.com/oauth/token",
-            "client": { "mode": "cimd" }
-          }
-        }
-      }
+      "url": "https://formcargo.com/mcp"
     }
   }
 }

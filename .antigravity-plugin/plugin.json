@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "formcargo",
   "displayName": "FormCargo",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Create website forms, add them to your site, test them and send submissions to email, Sheets, Notion, Airtable, Slack and more.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

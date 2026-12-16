@@ -5,7 +5,7 @@ to email, Google Sheets, Notion, Airtable, Slack, Discord, Telegram or a
 webhook, straight from your coding agent.
 
 One repository works in Claude Code, Codex, Gemini CLI and Antigravity. Each
-adds FormCargo's MCP server (`https://formcargo.com/mcp`) and three skills.
+adds FormCargo's MCP server (`https://formcargo.com/mcp`) and four skills.
 There is no API key: you sign in on formcargo.com.
 
 ## Install
@@ -20,8 +20,9 @@ Then type `/mcp`, choose **formcargo** and **Authenticate**.
 ### Codex
 
     codex plugin marketplace add formcargo/formcargo-plugins
+    codex plugin add formcargo@formcargo
 
-Then install **FormCargo** from the plugin list in the Codex app and sign in.
+Then run `codex mcp login formcargo` (or sign in from the Codex app).
 
 ### Gemini CLI
 
@@ -47,6 +48,8 @@ the contact form on this site."
 - `formcargo-setup`: add a working form to your site and send a test.
 - `formcargo-inbox`: review Your Inbox and Spam; release or delete only when
   you say so.
+- `formcargo-destinations`: connect and map email, Sheets, Notion, Airtable,
+  Slack, Discord, Telegram or webhooks.
 - `formcargo-debug-delivery`: find out why a submission didn't reach an app
   and retry it when you agree.
 

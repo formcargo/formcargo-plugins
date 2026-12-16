@@ -65,8 +65,9 @@ submission.
 - If `requiresDuplicateReview` is true, the app may already have this
   submission. Tell the person a retry could make a duplicate (a second row or
   message) and retry with `acknowledgeDuplicateRisk: true` only if they agree.
-- A `paid_plan_required` answer means the feature needs a paid plan (Pro $10
-  or Business $30 a month): tell the person and don't retry.
+- When an error says a paid plan is needed (Pro $10 or Business $30 a month),
+  tell the person and don't retry (`get_workspace` shows their plan and this
+  month's usage).
 - After a retry, call `get_deliveries` again and report the new result.
 
 ## 5. Report

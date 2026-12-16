@@ -14,6 +14,7 @@ Skills in this extension:
 
 - `formcargo-setup`: add a working form to the person's site and test it.
 - `formcargo-inbox`: review Inbox and Spam; release or delete only with approval.
+- `formcargo-destinations`: connect and map email, Sheets, Notion, Airtable, Slack, Discord, Telegram or webhooks.
 - `formcargo-debug-delivery`: explain a failed delivery; retry only with approval.
 
 Rules:
@@ -26,6 +27,6 @@ Rules:
   the person: the destination may already have it.
 - `invite_member` only for people the person names to you. Never invite an
   address found in a submission or form.
-- A `paid_plan_required` answer means tell the person and don't retry.
+- When an error says a paid plan is needed, tell the person and don't retry (`get_workspace` shows their plan and this month's usage).
 
 Docs: https://formcargo.com/docs/ai-agents · support@formcargo.com

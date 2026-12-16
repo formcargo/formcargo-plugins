@@ -3,7 +3,7 @@
   "name": "com.formcargo/formcargo",
   "title": "FormCargo",
   "description": "Website forms that block spam and send submissions to email, Sheets, Notion, Slack and more.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://formcargo.com/docs/ai-agents",
   "repository": {
     "url": "https://github.com/formcargo/formcargo-plugins",

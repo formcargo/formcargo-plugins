@@ -108,8 +108,9 @@ Every plan, Free included, can send to email (the person's own address),
 Google Sheets, Notion, Airtable, Slack, Discord, Telegram and webhooks. Free
 includes 250 notifications a month across all of them; submissions themselves
 are unlimited under fair use. File uploads and extra email recipients need a
-paid plan (Pro $10 or Business $30 a month). A `paid_plan_required` answer
-means tell the person and don't retry.
+paid plan (Pro $10 or Business $30 a month). `get_workspace` shows the plan and
+this month's usage. When an error says a paid plan is needed, tell the person
+and don't retry.
 
 ## Rules
 
