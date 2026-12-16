@@ -1,0 +1,12 @@
+{
+  "name": "formcargo",
+  "interface": { "displayName": "FormCargo" },
+  "plugins": [
+    {
+      "name": "formcargo",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

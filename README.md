@@ -1,18 +1,54 @@
-# FormCargo for Claude Code
+# FormCargo plugins
 
 Create website forms, add them to your site, test them and send submissions
 to email, Google Sheets, Notion, Airtable, Slack, Discord, Telegram or a
-webhook, straight from Claude Code.
+webhook, straight from your coding agent.
+
+One repository works in Claude Code, Codex, Gemini CLI and Antigravity. Each
+adds FormCargo's MCP server (`https://formcargo.com/mcp`) and three skills.
+There is no API key: you sign in on formcargo.com.
 
 ## Install
+
+### Claude Code
 
     claude plugin marketplace add formcargo/formcargo-plugins
     claude plugin install formcargo@formcargo
 
-Then type `/mcp`, choose **formcargo** and **Authenticate**. A FormCargo page
-opens: sign in (or sign up, free) and choose **Allow full access**.
+Then type `/mcp`, choose **formcargo** and **Authenticate**.
 
-Then ask: "Set up FormCargo for the contact form on this site."
+### Codex
+
+    codex plugin marketplace add formcargo/formcargo-plugins
+
+Then install **FormCargo** from the plugin list in the Codex app and sign in.
+
+### Gemini CLI
+
+    gemini extensions install https://github.com/formcargo/formcargo-plugins
+
+Then type `/mcp auth formcargo`.
+
+### Antigravity
+
+    agy plugin install https://github.com/formcargo/formcargo-plugins
+
+Then Plugins → Installed → MCP Servers → **Authenticate** (or `/mcp` in
+`agy`), and paste the code the page shows.
+
+### Signing in
+
+A FormCargo page opens: sign in (or sign up, free) and choose **Allow full
+access**, or turn some permissions off first. Then ask: "Set up FormCargo for
+the contact form on this site."
+
+## Skills
+
+- `formcargo-setup`: add a working form to your site and send a test.
+- `formcargo-inbox`: review Your Inbox and Spam; release or delete only when
+  you say so.
+- `formcargo-debug-delivery`: find out why a submission didn't reach an app
+  and retry it when you agree.
 
 ## What it can do
 
@@ -22,6 +58,10 @@ spam, retrying deliveries and inviting people to your workspace. Deleting
 anything needs your typed confirmation. It can never change billing or delete
 your account or workspace. Disconnect it any time from Developer on
 formcargo.com.
+
+The Free plan includes every integration with 250 notifications a month;
+submissions are unlimited under fair use. File uploads and extra email
+recipients need a paid plan.
 
 - Docs: https://formcargo.com/docs/ai-agents
 - Privacy: https://formcargo.com/privacy

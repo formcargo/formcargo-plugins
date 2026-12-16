@@ -23,12 +23,22 @@ Look for tools named `create_form`, `list_forms` and `get_installation_snippet`
 
 ## 2. Connect FormCargo
 
-This plugin adds FormCargo's MCP server (`https://formcargo.com/mcp`). If its
-tools are missing or ask to sign in, tell the person to type `/mcp`, choose
-**formcargo** and **Authenticate**. A FormCargo page opens: they sign in or
-sign up there (free, no card), pick a workspace and choose **Allow full
-access** (or turn some permissions off). Never ask for a password, code or
-token in chat. Once the tools appear, call `list_forms` to confirm.
+This plugin adds FormCargo's MCP server (`https://formcargo.com/mcp`). Sign-in
+happens on formcargo.com. If the tools are missing or ask to sign in, tell the
+person how to sign in for their agent:
+
+- **Claude Code:** type `/mcp`, choose **formcargo** and **Authenticate**.
+- **Codex:** sign-in starts when the plugin is installed. If it didn't finish,
+  run `codex mcp list` to find the FormCargo server, then
+  `codex mcp login <that name>`.
+- **Gemini CLI:** type `/mcp auth formcargo`.
+- **Antigravity:** Plugins → Installed → MCP Servers → **Authenticate** (or
+  `/mcp` in `agy`), then paste the code the page shows back into Antigravity.
+
+A FormCargo page opens: they sign in or sign up there (free, no card), pick a
+workspace and choose **Allow full access** (or turn some permissions off).
+Never ask for a password, code or token in chat. Some agents need a restart to
+load new tools. Once the tools appear, call `list_forms` to confirm.
 
 ## 3. Ask one question
 
@@ -38,8 +48,28 @@ is and which form to connect: usually the contact form. Then ask once:
 > I'll connect your contact form at `src/components/ContactForm.tsx` to
 > FormCargo and send one test. Right?
 
-If there is no form yet, offer to add a simple one (name, email, message) that
-matches the site's design.
+If there is no form yet, offer to add one that matches the site's design. When
+the person's request names a kind of form, use its usual fields. If their
+request ends with a blank "The form I want:" line (the prompt FormCargo's
+guides give people), ask which form they want:
+
+| Form | Fields (`name`) |
+| --- | --- |
+| Contact | name, email, message |
+| Newsletter or waitlist | email |
+| Feedback | rating (Great, Okay, Poor), message |
+| Quote request | name, email, service, date, details |
+| Support request | email, topic, details |
+| Job application | name, email, cv (a file: needs a paid plan and `enctype="multipart/form-data"`) |
+
+Otherwise use name, email and message. A framework guide with full code for
+each form shows the shape for that framework: https://formcargo.com/guides/html.md,
+https://formcargo.com/guides/nextjs.md, https://formcargo.com/guides/astro.md,
+https://formcargo.com/guides/react.md, https://formcargo.com/guides/vue.md,
+https://formcargo.com/guides/svelte.md, https://formcargo.com/guides/nuxt.md,
+https://formcargo.com/guides/hugo.md, https://formcargo.com/guides/gatsby.md,
+https://formcargo.com/guides/eleventy.md, https://formcargo.com/guides/react-router.md,
+https://formcargo.com/guides/angular.md or https://formcargo.com/guides/solidstart.md.
 
 ## 4. Create the form and install it
 
@@ -72,9 +102,14 @@ If they also want submissions in another app, see step 6.
 `list_connections` shows accounts already connected. To add one,
 `start_connection` returns a link: give it to the person, they approve on
 formcargo.com, and you wait. Then `get_destination_schema` and
-`configure_destination` to map fields. Email, Sheets, Notion, Airtable, Slack
-and webhooks are on paid plans; a `paid_plan_required` answer means tell the
-person and don't retry.
+`configure_destination` to map fields.
+
+Every plan, Free included, can send to email (the person's own address),
+Google Sheets, Notion, Airtable, Slack, Discord, Telegram and webhooks. Free
+includes 250 notifications a month across all of them; submissions themselves
+are unlimited under fair use. File uploads and extra email recipients need a
+paid plan (Pro $10 or Business $30 a month). A `paid_plan_required` answer
+means tell the person and don't retry.
 
 ## Rules
 
