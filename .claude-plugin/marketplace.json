@@ -1,0 +1,12 @@
+{
+  "name": "formcargo",
+  "owner": { "name": "FormCargo", "email": "support@formcargo.com" },
+  "metadata": { "description": "FormCargo for Claude Code" },
+  "plugins": [
+    {
+      "name": "formcargo",
+      "source": "./",
+      "description": "Create website forms, add them to your site and test them."
+    }
+  ]
+}
