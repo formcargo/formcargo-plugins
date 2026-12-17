@@ -42,12 +42,13 @@ Otherwise default to `name`, `email`, and `message`.
 ## 4. Create the form and wire it up
 
 1. Call `create_form` with a clear `name` (for example `"Contact"`). Only `name` is required; include `allowedOrigins` with the site's HTTPS origin if known, and a stable `idempotencyKey` such as `contact_v1`.
-2. Call `get_installation_snippet` with the new `formId`. It returns the exact HTML and spam protection markup.
+2. Call `get_installation_snippet` with the new `formId`. It returns the exact HTML.
 3. Update the person's form while keeping their design, labels, validation, and accessibility:
    - Keep `action` exactly as returned and `method="post"`.
    - Keep meaningful `name` attributes on every field (`name`, `email`, `message`).
-   - Include the spam protection parts from the snippet (the hidden trap field and verification script) exactly as given.
-   - For a JavaScript submit handler, post `FormData` to the same endpoint and treat any 2xx response as success.
+   - Anything else the snippet puts inside the form stays in it, exactly as given.
+   - Add the snippet's `<script>` tag once on the page, just before `</body>`. It runs the spam check and keeps visitors on the page.
+   - For a JavaScript submit handler, post `new FormData(form)` to the same endpoint and treat any 2xx response as success. The script adds the spam check to that `FormData`.
 4. Never invent an endpoint address or reuse an ID from another workspace.
 
 ## 5. Send a test submission

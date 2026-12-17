@@ -81,10 +81,13 @@ https://formcargo.com/guides/angular.md or https://formcargo.com/guides/solidsta
    accessibility:
    - `action` = the address from the snippet, exactly. `method="post"`.
    - every field keeps a meaningful `name` (`name`, `email`, `message`).
-   - copy the spam protection parts from the snippet (the hidden trap field
-     and the script) as given.
-   - for a JavaScript submit handler, post `FormData` to the same address and
-     treat any 2xx as success.
+   - anything else the snippet puts inside the form stays in it, exactly as
+     given.
+   - add the snippet's `<script>` tag once on the page, just before
+     `</body>`. It runs the spam check and keeps visitors on the page.
+   - for a JavaScript submit handler, post `new FormData(form)` to the same
+     address and treat any 2xx as success. The script adds the spam check to
+     that `FormData`.
 4. Never invent an address or reuse an ID from elsewhere. The address is meant
    to be public; it isn't a secret.
 

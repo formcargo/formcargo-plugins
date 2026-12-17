@@ -12,6 +12,8 @@ There is no API key: you sign in on formcargo.com.
 
 ### Claude Code
 
+Install the [FormCargo plugin from the Claude Directory](https://claude.ai/customize/plugins/id/1113b8c0-dda9-4ee3-bde6-dba6ad7462a6%40anthropic-plugin-directory?via=directory) (works in Claude Code, Cowork, and Claude apps), or run from your terminal:
+
     claude plugin marketplace add formcargo/formcargo-plugins
     claude plugin install formcargo@formcargo
 
