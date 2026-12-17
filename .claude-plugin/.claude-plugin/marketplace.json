@@ -1,0 +1,14 @@
+{
+  "name": "formcargo",
+  "description": "FormCargo plugins: website forms, spam filtering and delivery to your tools.",
+  "owner": { "name": "FormCargo", "email": "support@formcargo.com", "url": "https://formcargo.com" },
+  "plugins": [
+    {
+      "name": "formcargo",
+      "source": "./",
+      "description": "Create website forms, add them to your site and test them.",
+      "category": "productivity",
+      "homepage": "https://formcargo.com/docs/ai-agents"
+    }
+  ]
+}

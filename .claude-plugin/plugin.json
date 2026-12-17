@@ -22,10 +22,5 @@
     "airtable",
     "slack",
     "mcp"
-  ],
-  "icon": "./assets/logo.png",
-  "documentationUrl": "https://formcargo.com/docs/ai-agents",
-  "supportUrl": "https://formcargo.com/contact",
-  "privacyPolicyUrl": "https://formcargo.com/privacy",
-  "termsOfServiceUrl": "https://formcargo.com/terms"
+  ]
 }

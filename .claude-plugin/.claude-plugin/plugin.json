@@ -1,0 +1,26 @@
+{
+  "name": "formcargo",
+  "displayName": "FormCargo",
+  "version": "1.2.0",
+  "description": "Create website forms, add them to your site, test them and send submissions to email, Sheets, Notion, Airtable, Slack, Discord, Telegram or a webhook. Sign in on formcargo.com; no API keys.",
+  "author": {
+    "name": "FormCargo",
+    "email": "support@formcargo.com",
+    "url": "https://formcargo.com"
+  },
+  "homepage": "https://formcargo.com/docs/ai-agents",
+  "repository": "https://github.com/formcargo/formcargo-plugins",
+  "license": "MIT",
+  "keywords": [
+    "forms",
+    "form backend",
+    "contact form",
+    "spam",
+    "webhooks",
+    "google sheets",
+    "notion",
+    "airtable",
+    "slack",
+    "mcp"
+  ]
+}

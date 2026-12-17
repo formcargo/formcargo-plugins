@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "formcargo",
+  "displayName": "FormCargo",
+  "version": "1.2.0",
+  "description": "Create website forms, add them to your site, test them and send submissions to email, Sheets, Notion, Airtable, Slack and more.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Set up FormCargo for the contact form on this site",
+    "Show the latest submissions in my FormCargo Inbox",
+    "Why didn't my last FormCargo submission reach Slack?"
+  ],
+  "author": {
+    "name": "FormCargo",
+    "email": "support@formcargo.com",
+    "url": "https://formcargo.com"
+  },
+  "homepage": "https://formcargo.com/docs/ai-agents",
+  "repository": "https://github.com/formcargo/formcargo-plugins",
+  "license": "MIT",
+  "keywords": ["forms", "form backend", "contact form", "spam", "webhooks", "mcp"]
+}
