@@ -23,6 +23,5 @@
     "slack",
     "mcp"
   ],
-  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://formcargo.com/docs/ai-agents"
 }
