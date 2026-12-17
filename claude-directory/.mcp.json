@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "formcargo": {
+      "type": "http",
+      "url": "https://formcargo.com/mcp"
+    }
+  }
+}
