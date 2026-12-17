@@ -32,8 +32,8 @@
         ],
         "brandColor": "#F15A0F",
         "brandColorDark": "#F15A0F",
-        "composerIcon": "./assets/logo.png",
-        "logo": "./assets/logo.png"
+        "composerIcon": "./assets/logo.svg",
+        "logo": "./assets/logo.svg"
       }
     }
   }
