@@ -18,7 +18,7 @@ This plugin connects Claude to FormCargo's hosted MCP server and includes four g
 
 ## Capabilities and safety
 
-FormCargo tools cover form creation and configuration, notification destinations, test submissions, reading submissions, spam moderation, delivery retries, workspace plan inspection, and team invitations. Permanent deletions require explicit typed confirmation, and billing or account deletion are never exposed. You can disconnect Claude at any time from your FormCargo dashboard.
+FormCargo tools cover form creation and configuration, notification destinations, test submissions, reading submissions, spam moderation, delivery retries, workspace plan inspection, and team invitations. Permanent deletions require explicit typed confirmation, a new webhook or outside address waits until you approve it on formcargo.com, and billing or account deletion are never exposed. You can disconnect Claude at any time from your FormCargo dashboard.
 
 The Free plan includes all eight integrations with 250 notifications per month and unlimited submissions under fair use. File uploads and extra email recipients require a paid plan.
 

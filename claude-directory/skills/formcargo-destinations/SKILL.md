@@ -7,7 +7,7 @@ description: Send FormCargo form submissions to email, Google Sheets, Notion, Ai
 
 Every submission is saved in Your Inbox first, then sent to up to five destinations on the form. Every plan — Free included — supports all eight integrations (Free includes 250 notifications a month across all of them; Pro $10/mo includes 2,000; Business $30/mo includes 10,000; extra email recipients require a paid plan).
 
-You need FormCargo's tools (`list_forms`, `get_workspace`, `list_connections`, `start_connection`, `get_destination_schema`, `configure_destination`, `list_destinations`). If they are unavailable, follow the `formcargo-setup` skill's step 2 first.
+You need FormCargo's tools (`list_forms`, `get_workspace`, `list_connections`, `start_connection`, `get_destination_schema`, `configure_destination`, `list_destinations`, `add_email_destination`, `add_webhook_destination`, `add_chat_destination`, `update_destination`, `remove_destination`). If all are unavailable, follow the `formcargo-setup` skill's step 2 first. If only the `add_`, `update_` and `remove_` ones are unavailable, this connection doesn't have that permission: the person can connect FormCargo again and allow it, or you use `start_connection` with the app's name and they finish on formcargo.com.
 
 ## 1. Pick the form and inspect current destinations
 
@@ -19,7 +19,10 @@ You need FormCargo's tools (`list_forms`, `get_workspace`, `list_connections`, `
 
 Call `list_connections` to see accounts already authorized in this workspace.
 
-- **Email, Slack, Discord, Telegram, or webhook:** call `start_connection` with `formId` and `provider` (`email`, `slack`, `discord`, `telegram`, `webhook`). Give the returned approval link to the person so they can authorize and finish setup in FormCargo. Wait until they confirm, then call `list_destinations` to verify it is active.
+- **Email:** `add_email_destination` with the address the person gave you. Their own address and teammates who can read submissions start at once. Any other address waits for their approval, then for that person to confirm by email.
+- **Webhook:** `add_webhook_destination` with the HTTPS address the person gave you. `service` is `own` for their own server (it must echo the `challenge` it is sent), or `zapier`, `make`, or `n8n`. For `own`, the answer has a `signingKey`, shown once: put it in the server's environment, never in code or chat. It then waits for the person's approval.
+- **Slack, Discord, or Telegram:** if the channel is in `list_connections`, call `add_chat_destination` with its `connectionId`. If not, call `start_connection` with `formId` and `provider`, share the link, and wait for the person; the channel they pick is added to the form.
+- When an answer says `waiting_for_approval`, give the person its `approvalUrl`. Only they can approve it, signed in on formcargo.com; nothing is sent until then. Check with `list_destinations` afterwards.
 - **Google Sheets, Notion, or Airtable:**
   1. If the account is not in `list_connections`, call `start_connection` with `formId` and `provider` (`google_sheets`, `notion`, or `airtable`), share the returned approval link, and wait for the person to finish approving.
   2. Call `get_destination_schema` with `connectionId` (no `resourceId`) to list available spreadsheets, Notion data sources, or Airtable bases.

@@ -39,6 +39,11 @@ Then type `/mcp auth formcargo`.
 Then Plugins → Installed → MCP Servers → **Authenticate** (or `/mcp` in
 `agy`), and paste the code the page shows.
 
+### Kiro
+
+[Add to Kiro](https://kiro.dev/launch/mcp/add?name=formcargo&config=%7B%22url%22%3A%22https%3A%2F%2Fformcargo.com%2Fmcp%22%7D)
+(the MCP server, without the skills).
+
 ### Signing in
 
 A FormCargo page opens: sign in (or sign up, free) and choose **Allow full
@@ -60,8 +65,9 @@ the contact form on this site."
 Everything in the FormCargo API: forms and their settings, notifications and
 destinations, test submissions, reading submissions, releasing or removing
 spam, retrying deliveries and inviting people to your workspace. Deleting
-anything needs your typed confirmation. It can never change billing or delete
-your account or workspace. Disconnect it any time from Developer on
+anything needs your typed confirmation, and a new webhook or outside address
+waits until you approve it on formcargo.com. It can never change billing or
+delete your account or workspace. Disconnect it any time from Developer on
 formcargo.com.
 
 The Free plan includes every integration with 250 notifications a month;
