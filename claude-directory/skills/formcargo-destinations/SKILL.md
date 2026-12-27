@@ -28,7 +28,7 @@ Call `list_connections` to see accounts already authorized in this workspace.
   2. Call `get_destination_schema` with `connectionId` (no `resourceId`) to list available spreadsheets, Notion data sources, or Airtable bases.
   3. Ask the person which resource (and Airtable table, if Airtable) to use — never guess or switch accounts silently.
   4. Call `get_destination_schema` again with `connectionId` and `resourceId` (plus `tableId` for Airtable) to inspect real column or property names.
-  5. Show the proposed field-to-column mapping and confirm with the person, then call `configure_destination`.
+  5. Show the proposed field-to-column mapping and confirm with the person, then call `configure_destination`. Its `mapping` goes the other way round, column to field: the header for Google Sheets, the property or field `id` for Notion and Airtable.
 
 ## 3. Test end to end (only with approval)
 
