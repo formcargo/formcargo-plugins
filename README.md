@@ -16,15 +16,19 @@ Install the [FormCargo plugin from the Claude Directory](https://claude.ai/custo
 
     claude plugin marketplace add formcargo/formcargo-plugins
     claude plugin install formcargo@formcargo
+    claude mcp login plugin:formcargo:formcargo
 
-Then type `/mcp`, choose **formcargo** and **Authenticate**.
+The last line opens your browser to sign in. If it doesn't, type `/mcp` in Claude
+Code, choose **formcargo** and **Authenticate**. If Claude Code was already open,
+start a new session.
 
 ### Codex
 
     codex plugin marketplace add formcargo/formcargo-plugins
     codex plugin add formcargo@formcargo
+    codex mcp login formcargo
 
-Then run `codex mcp login formcargo` (or sign in from the Codex app).
+The last line opens the sign-in page. Then start a new Codex session.
 
 ### Gemini CLI
 
@@ -36,8 +40,9 @@ Then type `/mcp auth formcargo`.
 
     agy plugin install https://github.com/formcargo/formcargo-plugins
 
-Then Plugins → Installed → MCP Servers → **Authenticate** (or `/mcp` in
-`agy`), and paste the code the page shows.
+Then type `/plugin` in `agy`, open **formcargo** and choose **Sign in**. In
+the app: Plugins → Installed → FormCargo → Accounts → **Sign in**. Paste the
+code the page shows back there.
 
 ### Kiro
 
