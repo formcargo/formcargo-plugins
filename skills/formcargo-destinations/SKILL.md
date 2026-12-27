@@ -62,7 +62,9 @@ Call `list_connections` to see accounts already authorised in this workspace.
   4. Call `get_destination_schema` again with `connectionId` and `resourceId`
      (plus `tableId` for Airtable) to read the real column/property names.
   5. Show the proposed field → column mapping and confirm with the person, then
-     call `configure_destination`.
+     call `configure_destination`. Its `mapping` goes the other way round, column
+     to field: the header for Google Sheets, the property or field `id` for
+     Notion and Airtable.
 
 To change one later: `update_destination` pauses or resumes it, or drops one
 email address. `remove_destination` stops it for good, so ask first; removing
