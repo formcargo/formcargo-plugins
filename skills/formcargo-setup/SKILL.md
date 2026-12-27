@@ -18,8 +18,11 @@ one test submission arrived, and they saw it. Not "installed", not "signed in".
 Look for tools named `create_form`, `list_forms` and `get_installation_snippet`
 (often prefixed, such as `mcp__formcargo__list_forms`).
 
-- **Yes:** call `list_forms` to confirm it works, then go to step 3.
-- **No:** go to step 2.
+- **Yes:** call `list_forms` to confirm it works, then `get_workspace`, and
+  name that workspace when you ask in step 3. A person can have several, and
+  this connection works in only one. Then go to step 3.
+- **No:** the server may still be starting, and some agents load tools only
+  when asked. Check the **formcargo** server once more, then go to step 2.
 
 ## 2. Connect FormCargo
 
@@ -27,13 +30,14 @@ This plugin adds FormCargo's MCP server (`https://formcargo.com/mcp`). Sign-in
 happens on formcargo.com. If the tools are missing or ask to sign in, tell the
 person how to sign in for their agent:
 
-- **Claude Code:** type `/mcp`, choose **formcargo** and **Authenticate**.
-- **Codex:** sign-in starts when the plugin is installed. If it didn't finish,
-  run `codex mcp list` to find the FormCargo server, then
-  `codex mcp login <that name>`.
+- **Claude Code:** type `/mcp`, choose **formcargo** and **Authenticate**, or
+  run `claude mcp login plugin:formcargo:formcargo` in a terminal.
+- **Codex:** run `codex mcp login formcargo` in a terminal, then start a new
+  session. Installing the plugin from the terminal doesn't start sign-in.
 - **Gemini CLI:** type `/mcp auth formcargo`.
-- **Antigravity:** Plugins → Installed → MCP Servers → **Authenticate** (or
-  `/mcp` in `agy`), then paste the code the page shows back into Antigravity.
+- **Antigravity:** in `agy`, type `/plugin`, open **formcargo** and choose
+  **Sign in**. In the app: Plugins → Installed → FormCargo → Accounts →
+  **Sign in**. Then paste the code the page shows back there, not in the chat.
 
 A FormCargo page opens: they sign in or sign up there (free, no card), pick a
 workspace and choose **Allow full access** (or turn some permissions off).
@@ -46,7 +50,7 @@ Work out from the repository (README, package.json, the pages) what the site
 is and which form to connect: usually the contact form. Then ask once:
 
 > I'll connect your contact form at `src/components/ContactForm.tsx` to
-> FormCargo and send one test. Right?
+> FormCargo (workspace: My workspace) and send one test. Right?
 
 If there is no form yet, offer to add one that matches the site's design. When
 the person's request names a kind of form, use its usual fields. If their
