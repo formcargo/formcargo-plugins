@@ -61,8 +61,7 @@ Don't stop between forms. For each one:
    - with a JavaScript submit handler, keep that script (it adds the spam check to the form), post `new FormData(form)` to the same address, treat any 2xx as sent and show an error for the rest
    - a file field needs `enctype="multipart/form-data"`, the script, and Pro or Business
    - with a Content Security Policy, allow `https://formcargo.com` in `script-src`, `https://in.formcargo.com` in `connect-src` and `form-action`, and `blob:` in `worker-src`
-5. For how it's done in a framework, site builder or host, read `https://formcargo.com/guides/<name>.md`, such as `html`, `nextjs`, `astro`, `react`, `webflow` or `github-pages`.
-6. When you replace another service or an API route, leave its account, data and server code in place, and say what can be removed.
+5. When you replace another service or an API route, leave its account, data and server code in place, and say what can be removed.
 
 No project to open, as in a chat app or a site builder? Ask what the site is built with, skip step 2, and give the finished code with one line on where it goes.
 

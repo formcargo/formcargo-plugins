@@ -16,7 +16,7 @@ This plugin connects Claude to FormCargo's hosted MCP server and includes three 
 - `formcargo-destinations`: choose where submissions go (email, Sheets, Notion,
   Airtable, Slack, Discord, Telegram or a webhook), or pause and change that.
 - `formcargo-submissions`: one summary of what came in on every form, then
-  Spam, and why something didn't arrive. Can run on a schedule.
+  Spam, and why something didn't arrive. Works well as a daily or weekly check.
 
 ## Capabilities and safety
 
