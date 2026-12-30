@@ -2,7 +2,7 @@
 
 Create website forms, add them to your site, test them, and route submissions to email, Google Sheets, Notion, Airtable, Slack, Discord, Telegram, or a webhook directly from Claude.
 
-This plugin connects Claude to FormCargo's hosted MCP server and includes four guided skills. No API keys are needed: connect your FormCargo account with OAuth sign-in.
+This plugin connects Claude to FormCargo's hosted MCP server and includes three guided skills. No API keys are needed: connect your FormCargo account with OAuth sign-in.
 
 ## Getting started
 
@@ -11,10 +11,12 @@ This plugin connects Claude to FormCargo's hosted MCP server and includes four g
 
 ## Skills
 
-- `formcargo-setup`: create a form, add it to your site with built-in spam protection, and verify with a test submission.
-- `formcargo-inbox`: review Your Inbox and Spam, summarize new submissions, and release or delete items only with your approval.
-- `formcargo-destinations`: connect and map email, Google Sheets, Notion, Airtable, Slack, Discord, Telegram, or webhook notifications.
-- `formcargo-debug-delivery`: diagnose why a notification did not arrive and retry it only when you agree.
+- `formcargo-setup`: look through your project, connect the forms you pick, and
+  prove each one works from its real page.
+- `formcargo-destinations`: choose where submissions go (email, Sheets, Notion,
+  Airtable, Slack, Discord, Telegram or a webhook), or pause and change that.
+- `formcargo-submissions`: one summary of what came in on every form, then
+  Spam, and why something didn't arrive. Can run on a schedule.
 
 ## Capabilities and safety
 

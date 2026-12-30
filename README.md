@@ -5,7 +5,7 @@ to email, Google Sheets, Notion, Airtable, Slack, Discord, Telegram or a
 webhook, straight from your coding agent.
 
 One repository works in Claude Code, Codex, Gemini CLI and Antigravity. Each
-adds FormCargo's MCP server (`https://formcargo.com/mcp`) and four skills.
+adds FormCargo's MCP server (`https://formcargo.com/mcp`) and three skills.
 There is no API key: you sign in on formcargo.com.
 
 ## Install
@@ -57,13 +57,12 @@ the contact form on this site."
 
 ## Skills
 
-- `formcargo-setup`: add a working form to your site and send a test.
-- `formcargo-inbox`: review Your Inbox and Spam; release or delete only when
-  you say so.
-- `formcargo-destinations`: connect and map email, Sheets, Notion, Airtable,
-  Slack, Discord, Telegram or webhooks.
-- `formcargo-debug-delivery`: find out why a submission didn't reach an app
-  and retry it when you agree.
+- `formcargo-setup`: look through your project, connect the forms you pick, and
+  prove each one works from its real page.
+- `formcargo-destinations`: choose where submissions go (email, Sheets, Notion,
+  Airtable, Slack, Discord, Telegram or a webhook), or pause and change that.
+- `formcargo-submissions`: one summary of what came in on every form, then
+  Spam, and why something didn't arrive. Can run on a schedule.
 
 ## What it can do
 
