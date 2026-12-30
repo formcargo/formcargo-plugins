@@ -48,11 +48,11 @@ End with the one most useful next step, such as drafting a reply to Ada.
 
 ## Make it regular
 
-After the first summary, offer once to repeat it: every weekday morning, or every Monday. If this app can schedule tasks, set it up after a yes, with this prompt:
+After the first summary, mention once that they can get this summary every weekday morning or every Monday — either by setting up a recurring prompt themselves in their app, or by turning on the daily email in each form's Notifications tab. If they ask for a prompt to copy, give them this:
 
 > Use FormCargo to summarise submissions from every form since the last summary. Put the people to reply to first, then group by form. Only read: don't release, delete, retry or send anything. If nothing came in, say so in one line.
 
-If it can't, say so, and mention the daily email in each form's Notifications tab. During a scheduled run, only read.
+When running a repeated summary, only read.
 
 ## Spam
 
