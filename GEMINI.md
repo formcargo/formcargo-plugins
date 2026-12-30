@@ -12,10 +12,9 @@ full access**. Never ask for a password, code or token in chat.
 
 Skills in this extension:
 
-- `formcargo-setup`: add a working form to the person's site and test it.
-- `formcargo-inbox`: review Inbox and Spam; release or delete only with approval.
-- `formcargo-destinations`: connect and map email, Sheets, Notion, Airtable, Slack, Discord, Telegram or webhooks.
-- `formcargo-debug-delivery`: explain a failed delivery; retry only with approval.
+- `formcargo-setup`: look through the project, connect the forms the person picks, and test each from its page.
+- `formcargo-destinations`: connect, change, pause or remove where submissions go.
+- `formcargo-submissions`: summarise what came in on every form; check Spam; explain why something didn't arrive.
 
 Rules:
 
